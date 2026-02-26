@@ -68,3 +68,19 @@
   3. Choose: **Move**, **Delete**, or **Cancel**
 
   ---
+
+  ## Search
+
+  The search bar supports instant full-text search:
+
+  - **By Title:** `hotel california`
+  - **By Artist:** `eagles`
+  - **By Album:** `hell freezes over`
+  - **Fuzzy matching:** `hotl califrnia` still finds "Hotel California"
+
+  ### Search Filters
+  Click the filter icon to narrow results:
+  - **Type:** Song Name, Artist, Album, Tag
+  - **Scope:** Current category or entire library
+
+  ---
