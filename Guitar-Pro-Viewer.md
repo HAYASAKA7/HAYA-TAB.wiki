@@ -1,16 +1,21 @@
-# Guitar Pro Viewer
+# Guitar Pro & MusicXML Viewer
 
-  HAYA-TAB includes a powerful Guitar Pro viewer powered by [alphaTab](https://alphatab.net/).
+  HAYA-TAB includes a powerful score viewer powered by [alphaTab](https://alphatab.net/).
 
   ## Supported Formats
 
+  **Guitar Pro:**
   - `.gp3`, `.gp4`, `.gp5` (Guitar Pro 3-5)
   - `.gpx` (Guitar Pro 6)
   - `.gp` (Guitar Pro 7+)
 
+  **MusicXML:**
+  - `.xml`, `.musicxml` (Uncompressed MusicXML)
+  - `.mxl` (Compressed MusicXML)
+
   ## Opening Files
 
-  1. Right-click a GP tab → **"Open with Inner Viewer"**
+  1. Right-click a Guitar Pro or MusicXML tab → **"Open with Inner Viewer"**
   2. Wait for SoundFont to load (progress bar shown)
 
   ---

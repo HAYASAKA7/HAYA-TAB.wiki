@@ -9,7 +9,7 @@
 
   ## Key Features
 
-  - 📁 **Tab Management** - Upload or link PDF and Guitar Pro files (.gp, .gp5, .gpx)
+  - 📁 **Tab Management** - Upload or link PDF, Guitar Pro (.gp, .gp3, .gp4, .gp5, .gpx), and MusicXML (.xml, .musicxml, .mxl) files
   - 🔍 **Instant Search** - Full-text search with fuzzy matching across titles, artists, and albums
   - ☁️ **Cloud Sync** - WebDAV integration for Nextcloud, ownCloud, and other cloud services
   - 🎸 **Built-in Viewers** - PDF viewer with auto-scroll, Guitar Pro viewer with playback controls
@@ -20,9 +20,9 @@
   | Getting Started | User Guide | Developer |
   |-----------------|------------|-----------|
   | [Installation](Installation) | [Tab Management](Tab-Management) | [Development Setup](Development-Setup) |
-  | [Quick Start](Quick-Start) | [PDF Viewer](PDF-Viewer) | [Architecture](Architecture) |
-  | [Configuration](Configuration) | [Guitar Pro Viewer](Guitar-Pro-Viewer) | [API Reference](API-Reference) |
-  | | [WebDAV Integration](WebDAV-Integration) | [Contributing](Contributing) |
+  | [Quick Start](Quick-Start) | [PDF Viewer](PDF-Viewer) | [Troubleshooting](Troubleshooting) |
+  | | [Guitar Pro Viewer](Guitar-Pro-Viewer) | |
+  | | [WebDAV Integration](WebDAV-Integration) | |
 
   ## Support
 

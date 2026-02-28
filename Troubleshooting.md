@@ -21,141 +21,152 @@
   xattr -cr /path/to/HAYA-TAB.app
 
   # Or right-click → Open (first time only)
+  ```
 
-  Linux Permission Denied
+  ### Linux Permission Denied
 
-  Problem: Cannot execute binary
+  **Problem:** Cannot execute binary
 
-  Solution:
+  **Solution:**
+  ```bash
   chmod +x HAYA-TAB-linux-amd64
   ./HAYA-TAB-linux-amd64
+  ```
 
   ---
-  Playback Issues
 
-  No Sound in Guitar Pro Viewer
+  ## Playback Issues
 
-  Possible causes:
+  ### No Sound in Guitar Pro Viewer
+
+  **Possible causes:**
   1. SoundFont still loading (check progress bar)
-  2. System volume muted
-  3. Track is muted in the viewer
+  1. System volume muted
+  2. Track is muted in the viewer
 
-  Solution:
+  **Solution:**
   - Wait for SoundFont to fully load
   - Check system audio settings
   - Click track selector and ensure track isn't muted
 
-  Playback Stuttering
+  ### Playback Stuttering
 
-  Possible causes:
+  **Possible causes:**
   1. Large file with many tracks
   2. System resources low
 
-  Solution:
+  **Solution:**
   - Close other applications
   - Try a simpler file first
   - Reduce playback speed
 
   ---
-  Sync Issues
 
-  Files Not Appearing After Sync
+  ## Sync Issues
 
-  Possible causes:
+  ### Files Not Appearing After Sync
+
+  **Possible causes:**
   1. Unsupported file format
   2. File in subdirectory (sync is not recursive by default)
 
-  Solution:
-  - Ensure files are .pdf, .gp, .gp3, .gp4, .gp5, or .gpx
+  **Solution:**
+  - Ensure files are `.pdf`, `.gp`, `.gp3`, `.gp4`, `.gp5`, `.gpx`, `.xml`, `.musicxml`, or `.mxl`
   - Move files to the root of sync folder
   - Click "Sync Now" again
 
-  Duplicate Entries
+  ### Duplicate Entries
 
-  Cause: Same file synced multiple times
+  **Cause:** Same file synced multiple times
 
-  Solution:
-  - Duplicates are renamed with _copy1, _copy2 suffix
+  **Solution:**
+  - Duplicates are renamed with `_copy1`, `_copy2` suffix
   - Delete unwanted copies manually
   - Check sync paths for overlapping folders
 
   ---
-  WebDAV Issues
 
-  Connection Failed
+  ## WebDAV Issues
 
-  Checklist:
-  - URL ends with /
+  ### Connection Failed
+
+  **Checklist:**
+  - URL ends with `/`
   - Username/password correct
   - WebDAV enabled on server
   - Using HTTPS (not HTTP)
   - No firewall blocking
 
-  Test in browser:
+  **Test in browser:**
+  ```
   https://your-server.com/remote.php/dav/files/username/
+  ```
 
-  Slow Cloud File Loading
+  ### Slow Cloud File Loading
 
-  Cause: Large files streaming over network
+  **Cause:** Large files streaming over network
 
-  Solution:
+  **Solution:**
   - Download frequently-used files locally
   - Check internet connection speed
   - Use wired connection if possible
 
   ---
-  Database Issues
 
-  Library Empty After Update
+  ## Database Issues
 
-  Cause: Database migration issue
+  ### Library Empty After Update
 
-  Solution:
-  1. Check data/ folder for .db file
+  **Cause:** Database migration issue
+
+  **Solution:**
+  1. Check `data/` folder for `.db` file
   2. If missing, restore from backup
   3. Report issue on GitHub with version info
 
-  Search Not Working
+  ### Search Not Working
 
-  Cause: FTS5 index corruption
+  **Cause:** FTS5 index corruption
 
-  Solution:
+  **Solution:**
   1. Close HAYA-TAB
-  2. Delete data/haya-tab.db-wal and data/haya-tab.db-shm
+  2. Delete `data/haya-tab.db-wal` and `data/haya-tab.db-shm`
   3. Restart app (index rebuilds automatically)
 
   ---
-  Performance Issues
 
-  Slow Startup
+  ## Performance Issues
 
-  Possible causes:
+  ### Slow Startup
+
+  **Possible causes:**
   1. Large library (10,000+ tabs)
   2. Many sync paths
   3. Slow disk
 
-  Solution:
+  **Solution:**
   - First startup after update may be slow (migration)
   - Subsequent startups should be faster
   - Consider SSD if using HDD
 
-  High Memory Usage
+  ### High Memory Usage
 
-  Cause: Many tabs open or large cover art cache
+  **Cause:** Many tabs open or large cover art cache
 
-  Solution:
+  **Solution:**
   - Close unused viewer tabs
-  - Clear cover cache: delete covers/ folder
+  - Clear cover cache: delete `covers/` folder
   - Restart application
 
   ---
-  Still Having Issues?
 
-  1. Check https://github.com/HAYASAKA7/HAYA-TAB/issues for similar problems
+  ## Still Having Issues?
+
+  1. Check [GitHub Issues](https://github.com/HAYASAKA7/HAYA-TAB/issues) for similar problems
   2. Create a new issue with:
-    - HAYA-TAB version
-    - Operating system
-    - Steps to reproduce
-    - Error messages (if any)
+     - HAYA-TAB version
+     - Operating system
+     - Steps to reproduce
+     - Error messages (if any)
 
   ---

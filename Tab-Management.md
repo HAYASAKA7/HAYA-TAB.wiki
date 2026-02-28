@@ -6,8 +6,10 @@
   Copies the file into HAYA-TAB's internal `storage/` folder.
 
   1. Right-click on empty space → **"Upload TAB"**
-  2. Select PDF or Guitar Pro file(s)
+  2. Select PDF, Guitar Pro, or MusicXML file(s)
   3. Metadata is auto-parsed from filename
+
+  **Supported formats:** `.pdf`, `.gp`, `.gp3`, `.gp4`, `.gp5`, `.gpx`, `.xml`, `.musicxml`, `.mxl`
 
   **Best for:** Files you want HAYA-TAB to manage completely.
 

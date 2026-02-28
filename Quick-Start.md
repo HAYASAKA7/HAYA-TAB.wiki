@@ -11,7 +11,7 @@
   **Option A: Upload a Tab**
   1. Right-click on empty space in the library
   2. Select **"Upload TAB"**
-  3. Choose a PDF or Guitar Pro file
+  3. Choose a PDF, Guitar Pro, or MusicXML file
   4. The file is copied to HAYA-TAB's internal storage
 
   **Option B: Link an Existing File**

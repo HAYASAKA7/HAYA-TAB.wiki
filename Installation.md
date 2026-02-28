@@ -56,7 +56,7 @@
   # 4. Build for production
   wails build
 
-  Cross-Platform Builds
+  # Cross-Platform Builds
 
   # Windows
   wails build -platform windows/amd64
@@ -69,7 +69,8 @@
 
   # Linux
   wails build -platform linux/amd64
+  ```
 
-  Build output will be in the build/bin/ directory.
+  Build output will be in the `build/bin/` directory.
 
   ---
