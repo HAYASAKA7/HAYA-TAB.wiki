@@ -13,7 +13,8 @@
   - 🔍 **Instant Search** - Full-text search with fuzzy matching across titles, artists, and albums
   - ☁️ **Cloud Sync** - WebDAV integration for Nextcloud, ownCloud, and other cloud services
   - 🎸 **Built-in Viewers** - PDF viewer with auto-scroll, Guitar Pro viewer with playback controls
-  - 🌐 **Multi-language** - English, Chinese (Simplified/Traditional), Japanese
+  - 🌐 **Multi-language** - English, Chinese (Simplified/Traditional), Japanese with auto-detect system language
+  - 🔒 **Security** - XSS prevention and machine-specific encryption for credentials
 
   ## Quick Links
 

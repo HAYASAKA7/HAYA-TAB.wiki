@@ -62,7 +62,8 @@
 
   ### Move Tabs to Category
   - Drag and drop tabs onto a category
-  - Or right-click tab → **"Move to Category"**
+  - Or right-click tab → **"Add to Category"** to add to a category
+  - Or right-click tab → **"Remove from Category"** to remove from current category (not available for cloud storage category)
 
   ### Batch Operations
   1. Hold `Ctrl`/`Cmd` and click to select multiple tabs

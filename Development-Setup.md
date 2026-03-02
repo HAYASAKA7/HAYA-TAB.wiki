@@ -69,9 +69,9 @@
   │   │   └── views/      # Page views
   │   └── vite.config.ts
   ├── pkg/                # Go packages
-  │   ├── store/          # SQLite + FTS5
+  │   ├── store/          # SQLite + FTS5 (database_tabs.go, database_categories.go, database_settings.go)
   │   ├── sync/           # File sync engine
-  │   ├── metadata/       # Parsing logic
+  │   ├── metadata/       # Parsing logic (MusicBrainz integration, initial calculation)
   │   ├── watcher/        # File watcher
   │   └── coverpool/      # Cover download pool
   ├── storage/            # Uploaded tabs
